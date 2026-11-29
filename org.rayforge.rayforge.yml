@@ -190,35 +190,23 @@ modules:
         url: https://files.pythonhosted.org/packages/08/6a/e5fc57136e8bacccb2b39627dea2cd546540a06181e22fe6db90e15b3ae4/msgpack-1.2.3-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl
         sha256: 5e0d7950ca3c1bbae291d0552dd3bb2792fc680629c4c0d44e47e5bab969f3ca
 
-  # raygeo and raydriver ship prebuilt manylinux wheels for both x86_64 and
-  # aarch64 (cp311-abi3), so no Rust compilation is needed anymore. Their
-  # runtime dependencies (msgpack, numpy) are installed by separate modules.
+  # raygeo ships prebuilt manylinux wheels for both x86_64 and aarch64
+  # (cp311-abi3), so no Rust compilation is needed anymore. It now also
+  # contains the driver stack formerly shipped as the raydriver package.
+  # Its runtime dependencies (msgpack, numpy) are installed by separate
+  # modules.
   - name: python3-raygeo
     buildsystem: simple
     build-commands:
       - pip3 install --verbose --exists-action=i --no-index --find-links="file://${PWD}"
-        --prefix=${FLATPAK_DEST} "raygeo==1.102.1" --no-deps --no-build-isolation
+        --prefix=${FLATPAK_DEST} "raygeo==2.3.0" --no-deps --no-build-isolation
     sources:
       - type: file
-        url: https://files.pythonhosted.org/packages/89/f0/95d862b8334d85644da1af20bf5f3397a958197c8d9e3ddd93547daf56ba/raygeo-1.102.1-cp311-abi3-manylinux_2_35_x86_64.whl
-        sha256: ae6d89fe911f01a726145f4767665c7ca9061d2740358a17394d1f42715b448e
+        url: https://files.pythonhosted.org/packages/75/18/d94a88c0a5c09b9f3d50cedce8ef9b49fdfe0ecde0c327a6a1c114d824db/raygeo-2.3.0-cp311-abi3-manylinux_2_35_x86_64.whl
+        sha256: c7749bc754ef09c1d44e55ed7cecd82a6a34d558bdb89261c47053eb08e1dfa1
       - type: file
-        url: https://files.pythonhosted.org/packages/92/65/74542494647a6df161e0e5a7b463304a34cdaf7deb52ce1a062d992c4c91/raygeo-1.102.1-cp311-abi3-manylinux_2_35_aarch64.whl
-        sha256: da8d34e59368f6e5b50a68960bd287287db6e695c29bcb1d3a4d8f780345d748
-
-  - name: python3-raydriver
-    buildsystem: simple
-    build-commands:
-      - pip3 install --verbose --exists-action=i --no-index --find-links="file://${PWD}"
-        --prefix=${FLATPAK_DEST} "raydriver==1.23.1" --no-deps --no-build-isolation
-    sources:
-      - type: file
-        url: https://files.pythonhosted.org/packages/dc/c6/c28a5c086114fc8d464d83a3419fe0582e2c1a8a75306e48bbcdea925a72/raydriver-1.23.1-cp311-abi3-manylinux_2_34_x86_64.whl
-        sha256: 9c257a003d77ddf7c8da0dc8f2c67aeb8bb7498f0a9e791df5a2553fae2b4ccc
-      - type: file
-        url: https://files.pythonhosted.org/packages/cf/c5/9b5d79ef4e158a303fec6e4ddeab76ea53850555f58b462627101d88883d/raydriver-1.23.1-cp311-abi3-manylinux_2_34_aarch64.whl
-        sha256: 4ee6313fefb69bb332a36ed079893fa060fd42474c05c9800a1e58259284ef17
-
+        url: https://files.pythonhosted.org/packages/50/e0/c1afe11e14e32abc0d02f0ec75439756d17d9becfdcedac2c2e88b0ada0a/raygeo-2.3.0-cp311-abi3-manylinux_2_35_aarch64.whl
+        sha256: 89874190b6c84a569ad913549345fdb527e7f52d0f9a97c6251788728d414742
 
   - name: python3-pyclipper
     buildsystem: simple
@@ -267,9 +255,9 @@ modules:
     sources:
       - type: git
         url: https://github.com/barebaric/rayforge.git
-        tag: 1.15.0-beta2
+        tag: 1.15.0-beta3
         x-checker-data:
           type: git
           url: https://github.com/barebaric/rayforge.git
           tag-pattern: ^([\d\.]+(?:-[\w\.]+)?)$
-        commit: 32263a734981abd703fd2e81440a9c0ffddf37d4
+        commit: b4f1d180f7fdc834a0236776dc3465187468511c
