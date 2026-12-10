@@ -102,8 +102,8 @@ modules:
         buildsystem: meson
         sources:
           - type: archive
-            url: https://github.com/libvips/libvips/releases/download/v8.18.7/vips-8.18.7.tar.xz
-            sha256: 5baaead3b0bb20ffdb9e9ff09aa9fda08620923df77b63b436654cb5e0b3bf94
+            url: https://github.com/libvips/libvips/releases/download/v8.19.0/vips-8.19.0.tar.xz
+            sha256: a2eb91459bd12bbe25c5a76e186efb410f56291bec4b8939a40f80228c153464
       - name: python3-cffi
         buildsystem: simple
         build-commands:
@@ -165,16 +165,16 @@ modules:
         CARGO_HOME: /run/build/python3-vtracer/cargo
         CARGO_NET_OFFLINE: 'true'
     build-commands:
-      - cargo fetch --manifest-path ./cmdapp/Cargo.toml --verbose
-      - maturin build --release --compatibility linux --manifest-path ./cmdapp/Cargo.toml
-      - pip3 install --verbose --exists-action=i --no-index --find-links=file://${PWD}/target/wheels
+      - cargo fetch --manifest-path ./crates/vtracer-py/Cargo.toml --verbose
+      - maturin build --release --compatibility linux --manifest-path ./crates/vtracer-py/Cargo.toml
+      - pip3 install --verbose --exists-action=i --no-index --find-links=file://${PWD}/crates/vtracer-py/target/wheels
         --prefix=${FLATPAK_DEST} vtracer --no-build-isolation
     sources:
       - cargo-sources-vtracer.json
       - type: git
         url: https://github.com/visioncortex/vtracer.git
-        tag: 0.6.15
-        commit: fd9cdb08e622f237eb05be553a020ddc9e4c47a1
+        tag: 1.0.0
+        commit: f045d9e93ad89cbd0339d998a5337d3c8d937a75
 
 
   - name: python3-msgpack
@@ -199,14 +199,14 @@ modules:
     buildsystem: simple
     build-commands:
       - pip3 install --verbose --exists-action=i --no-index --find-links="file://${PWD}"
-        --prefix=${FLATPAK_DEST} "raygeo==2.3.0" --no-deps --no-build-isolation
+        --prefix=${FLATPAK_DEST} "raygeo==2.9.3" --no-deps --no-build-isolation
     sources:
       - type: file
-        url: https://files.pythonhosted.org/packages/75/18/d94a88c0a5c09b9f3d50cedce8ef9b49fdfe0ecde0c327a6a1c114d824db/raygeo-2.3.0-cp311-abi3-manylinux_2_35_x86_64.whl
-        sha256: c7749bc754ef09c1d44e55ed7cecd82a6a34d558bdb89261c47053eb08e1dfa1
+        url: https://files.pythonhosted.org/packages/7f/4b/ca6f8bca3586568e9d6d57315e1d1a58cc6f804003069486f10c9900ceba/raygeo-2.9.3-cp311-abi3-manylinux_2_35_x86_64.whl
+        sha256: 76f323247c96c780ee4c25749c5c9101b39d027c6635bd2c13d637929b87c205
       - type: file
-        url: https://files.pythonhosted.org/packages/50/e0/c1afe11e14e32abc0d02f0ec75439756d17d9becfdcedac2c2e88b0ada0a/raygeo-2.3.0-cp311-abi3-manylinux_2_35_aarch64.whl
-        sha256: 89874190b6c84a569ad913549345fdb527e7f52d0f9a97c6251788728d414742
+        url: https://files.pythonhosted.org/packages/62/05/41adaa265e7a048709b664116bec0f91789294cc44f94b7a5edbb2dcfc67/raygeo-2.9.3-cp311-abi3-manylinux_2_35_aarch64.whl
+        sha256: 1102d06b81f0e93420804fbadda7b37c7c2e600e210a7cadb0d1e51779f46250
 
   - name: python3-pyclipper
     buildsystem: simple
