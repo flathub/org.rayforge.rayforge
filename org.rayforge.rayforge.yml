@@ -199,14 +199,14 @@ modules:
     buildsystem: simple
     build-commands:
       - pip3 install --verbose --exists-action=i --no-index --find-links="file://${PWD}"
-        --prefix=${FLATPAK_DEST} "raygeo==2.9.3" --no-deps --no-build-isolation
+        --prefix=${FLATPAK_DEST} "raygeo==2.9.8" --no-deps --no-build-isolation
     sources:
       - type: file
-        url: https://files.pythonhosted.org/packages/7f/4b/ca6f8bca3586568e9d6d57315e1d1a58cc6f804003069486f10c9900ceba/raygeo-2.9.3-cp311-abi3-manylinux_2_35_x86_64.whl
-        sha256: 76f323247c96c780ee4c25749c5c9101b39d027c6635bd2c13d637929b87c205
+        url: https://files.pythonhosted.org/packages/12/d5/d0993c28f38a3d28071f0dfca499c7c27249f856729a08e4f3466c31db97/raygeo-2.9.8-cp311-abi3-manylinux_2_35_x86_64.whl
+        sha256: 4a3a7f1a5c57c5451cf532a9e83bdab245f13e9638584ede25ea7ac308bf3546
       - type: file
-        url: https://files.pythonhosted.org/packages/62/05/41adaa265e7a048709b664116bec0f91789294cc44f94b7a5edbb2dcfc67/raygeo-2.9.3-cp311-abi3-manylinux_2_35_aarch64.whl
-        sha256: 1102d06b81f0e93420804fbadda7b37c7c2e600e210a7cadb0d1e51779f46250
+        url: https://files.pythonhosted.org/packages/6e/08/ca09b4d3bee38f888cb919dacafb3006ee9ce5067189d2eafd000fe3f85f/raygeo-2.9.8-cp311-abi3-manylinux_2_35_aarch64.whl
+        sha256: 982d344b3a75c383cf133697c0be4cd24240e0bfd210175408a9b65140e85e71
 
   - name: python3-pyclipper
     buildsystem: simple
