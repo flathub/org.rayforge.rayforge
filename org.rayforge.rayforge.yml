@@ -173,8 +173,8 @@ modules:
       - cargo-sources-vtracer.json
       - type: git
         url: https://github.com/visioncortex/vtracer.git
-        tag: 1.0.0
-        commit: f045d9e93ad89cbd0339d998a5337d3c8d937a75
+        tag: 1.1.0
+        commit: c1ed5416aa739a93fa196c7f10fe5383d801be97
 
 
   - name: python3-msgpack
@@ -199,14 +199,14 @@ modules:
     buildsystem: simple
     build-commands:
       - pip3 install --verbose --exists-action=i --no-index --find-links="file://${PWD}"
-        --prefix=${FLATPAK_DEST} "raygeo==2.9.8" --no-deps --no-build-isolation
+        --prefix=${FLATPAK_DEST} "raygeo==2.10.1" --no-deps --no-build-isolation
     sources:
       - type: file
-        url: https://files.pythonhosted.org/packages/12/d5/d0993c28f38a3d28071f0dfca499c7c27249f856729a08e4f3466c31db97/raygeo-2.9.8-cp311-abi3-manylinux_2_35_x86_64.whl
-        sha256: 4a3a7f1a5c57c5451cf532a9e83bdab245f13e9638584ede25ea7ac308bf3546
+        url: https://files.pythonhosted.org/packages/2b/de/d6fab382be0e20e2bcfec3d8d5196418b2b7fc0a3fdb8de8cc3d928c71cf/raygeo-2.10.1-cp311-abi3-manylinux_2_35_x86_64.whl
+        sha256: 9cf28635b9bd6029334194b20c22750836c112c021a0f3ca31964efb4ec27677
       - type: file
-        url: https://files.pythonhosted.org/packages/6e/08/ca09b4d3bee38f888cb919dacafb3006ee9ce5067189d2eafd000fe3f85f/raygeo-2.9.8-cp311-abi3-manylinux_2_35_aarch64.whl
-        sha256: 982d344b3a75c383cf133697c0be4cd24240e0bfd210175408a9b65140e85e71
+        url: https://files.pythonhosted.org/packages/80/07/f4075fa91c28d4061232a2a7e1833748c98d6c24301562e1263d41ac18c9/raygeo-2.10.1-cp311-abi3-manylinux_2_35_aarch64.whl
+        sha256: 057df84caa8d3af93520266fc3b9dd6b8ae4fc87c783c81a07ab40ccb4c27981
 
   - name: python3-pyclipper
     buildsystem: simple
@@ -254,10 +254,10 @@ modules:
         -c 'import sys; print("%s.%s" %sys.version_info[0:2])')/site-packages/rayforge/version.txt
     sources:
       - type: git
-        url: https://github.com/barebaric/rayforge.git
+        url: https://github.com/rayforge-org/rayforge.git
         tag: 1.15.0
         x-checker-data:
           type: git
-          url: https://github.com/barebaric/rayforge.git
+          url: https://github.com/rayforge-org/rayforge.git
           tag-pattern: ^([\d\.]+(?:-[\w\.]+)?)$
         commit: cf3f45cf72fdf06803e55bc255b532ce9c326a48
