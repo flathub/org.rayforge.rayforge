@@ -1,5 +1,5 @@
 ### Rayforge Flatpak
-This is the Flathub package of [Rayforge](https://github.com/barebaric/rayforge).
+This is the Flathub package of [Rayforge](https://github.com/rayforge-org/rayforge).
 
 ## Building
 This package can be built locally by running
