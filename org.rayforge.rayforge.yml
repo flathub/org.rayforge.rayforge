@@ -1,6 +1,6 @@
 app-id: org.rayforge.rayforge
 runtime: org.gnome.Platform
-runtime-version: '49'
+runtime-version: '50'
 sdk: org.gnome.Sdk
 sdk-extensions:
   - org.freedesktop.Sdk.Extension.rust-stable
@@ -25,16 +25,13 @@ modules:
         --prefix=${FLATPAK_DEST} "scikit-build>=0.14.0" --no-build-isolation
     sources:
       - type: file
-        url: 
-          https://files.pythonhosted.org/packages/12/b3/231ffd4ab1fc9d679809f356cebee130ac7daa00d6d6f3206dd4fd137e9e/distro-1.9.0-py3-none-any.whl
+        url: https://files.pythonhosted.org/packages/12/b3/231ffd4ab1fc9d679809f356cebee130ac7daa00d6d6f3206dd4fd137e9e/distro-1.9.0-py3-none-any.whl
         sha256: 7bffd925d65168f85027d8da9af6bddab658135b840670a223589bc0c8ef02b2
       - type: file
-        url: 
-          https://files.pythonhosted.org/packages/88/ef/eb23f262cca3c0c4eb7ab1933c3b1f03d021f2c48f54763065b6f0e321be/packaging-24.2-py3-none-any.whl
+        url: https://files.pythonhosted.org/packages/88/ef/eb23f262cca3c0c4eb7ab1933c3b1f03d021f2c48f54763065b6f0e321be/packaging-24.2-py3-none-any.whl
         sha256: 09abb1bccd265c01f4a3aa3f7a7db064b36514d2cba19a2f694fe6150451a759
       - type: file
-        url: 
-          https://files.pythonhosted.org/packages/c3/a3/21b519f58de90d684056c52ec4e45f744cfda7483f082dcc4dd18cc74a93/scikit_build-0.18.1-py3-none-any.whl
+        url: https://files.pythonhosted.org/packages/c3/a3/21b519f58de90d684056c52ec4e45f744cfda7483f082dcc4dd18cc74a93/scikit_build-0.18.1-py3-none-any.whl
         sha256: a6860e300f6807e76f21854163bdb9db16afc74eadf34bd6a9947d3fdfcd725a
     cleanup:
       - '*'
@@ -46,8 +43,7 @@ modules:
         --prefix=${FLATPAK_DEST} "pybind11>=2.13.2" --no-build-isolation
     sources:
       - type: file
-        url: 
-          https://files.pythonhosted.org/packages/13/2f/0f24b288e2ce56f51c920137620b4434a38fd80583dbbe24fc2a1656c388/pybind11-2.13.6-py3-none-any.whl
+        url: https://files.pythonhosted.org/packages/13/2f/0f24b288e2ce56f51c920137620b4434a38fd80583dbbe24fc2a1656c388/pybind11-2.13.6-py3-none-any.whl
         sha256: 237c41e29157b962835d356b370ededd57594a26d5894a795960f0047cb5caf5
     cleanup:
       - '*'
@@ -59,16 +55,13 @@ modules:
         --prefix=${FLATPAK_DEST} "meson-python>=0.17.1" --no-build-isolation
     sources:
       - type: file
-        url: 
-          https://files.pythonhosted.org/packages/7d/ec/40c0ddd29ef4daa6689a2b9c5ced47d5b58fa54ae149b19e9a97f4979c8c/meson_python-0.17.1-py3-none-any.whl
+        url: https://files.pythonhosted.org/packages/7d/ec/40c0ddd29ef4daa6689a2b9c5ced47d5b58fa54ae149b19e9a97f4979c8c/meson_python-0.17.1-py3-none-any.whl
         sha256: 30a75c52578ef14aff8392677b09c39346e0a24d2b2c6204b8ed30583c11269c
       - type: file
-        url: 
-          https://files.pythonhosted.org/packages/88/ef/eb23f262cca3c0c4eb7ab1933c3b1f03d021f2c48f54763065b6f0e321be/packaging-24.2-py3-none-any.whl
+        url: https://files.pythonhosted.org/packages/88/ef/eb23f262cca3c0c4eb7ab1933c3b1f03d021f2c48f54763065b6f0e321be/packaging-24.2-py3-none-any.whl
         sha256: 09abb1bccd265c01f4a3aa3f7a7db064b36514d2cba19a2f694fe6150451a759
       - type: file
-        url: 
-          https://files.pythonhosted.org/packages/e8/61/9dd3e68d2b6aa40a5fc678662919be3c3a7bf22cba5a6b4437619b77e156/pyproject_metadata-0.9.0-py3-none-any.whl
+        url: https://files.pythonhosted.org/packages/e8/61/9dd3e68d2b6aa40a5fc678662919be3c3a7bf22cba5a6b4437619b77e156/pyproject_metadata-0.9.0-py3-none-any.whl
         sha256: fc862aab066a2e87734333293b0af5845fe8ac6cb69c451a41551001e923be0b
     cleanup:
       - '*'
@@ -80,24 +73,19 @@ modules:
         --prefix=${FLATPAK_DEST} "pythran>=0.14.0" --no-build-isolation
     sources:
       - type: file
-        url: 
-          https://files.pythonhosted.org/packages/44/e4/6e8731d4d10dd09942a6f5015b2148ae612bf13e49629f33f9fade3c8253/beniget-0.4.2.post1-py3-none-any.whl
+        url: https://files.pythonhosted.org/packages/44/e4/6e8731d4d10dd09942a6f5015b2148ae612bf13e49629f33f9fade3c8253/beniget-0.4.2.post1-py3-none-any.whl
         sha256: e1b336e7b5f2ae201e6cc21f533486669f1b9eccba018dcff5969cd52f1c20ba
       - type: file
-        url: 
-          https://files.pythonhosted.org/packages/a3/61/8001b38461d751cd1a0c3a6ae84346796a5758123f3ed97a1b121dfbf4f3/gast-0.6.0-py3-none-any.whl
+        url: https://files.pythonhosted.org/packages/a3/61/8001b38461d751cd1a0c3a6ae84346796a5758123f3ed97a1b121dfbf4f3/gast-0.6.0-py3-none-any.whl
         sha256: 52b182313f7330389f72b069ba00f174cfe2a06411099547288839c6cbafbd54
       - type: file
-        url: 
-          https://files.pythonhosted.org/packages/ec/d0/c12ddfd3a02274be06ffc71f3efc6d0e457b0409c4481596881e748cb264/numpy-2.2.2.tar.gz
+        url: https://files.pythonhosted.org/packages/ec/d0/c12ddfd3a02274be06ffc71f3efc6d0e457b0409c4481596881e748cb264/numpy-2.2.2.tar.gz
         sha256: ed6906f61834d687738d25988ae117683705636936cc605be0bb208b23df4d8f
       - type: file
-        url: 
-          https://files.pythonhosted.org/packages/a3/58/35da89ee790598a0700ea49b2a66594140f44dec458c07e8e3d4979137fc/ply-3.11-py2.py3-none-any.whl
+        url: https://files.pythonhosted.org/packages/a3/58/35da89ee790598a0700ea49b2a66594140f44dec458c07e8e3d4979137fc/ply-3.11-py2.py3-none-any.whl
         sha256: 096f9b8350b65ebd2fd1346b12452efe5b9607f7482813ffca50c22722a807ce
       - type: file
-        url: 
-          https://files.pythonhosted.org/packages/65/0a/557cef9d89cd21d7a4850c31701b7cfa78f6cc8b09249df678d174b6e6ca/pythran-0.17.0-py3-none-any.whl
+        url: https://files.pythonhosted.org/packages/65/0a/557cef9d89cd21d7a4850c31701b7cfa78f6cc8b09249df678d174b6e6ca/pythran-0.17.0-py3-none-any.whl
         sha256: be569cc2817b625ccd2c8f74fa3c93806f245c65fadc282c26a9f546ebd34cfa
 
   - name: python3-pyvips
@@ -114,8 +102,8 @@ modules:
         buildsystem: meson
         sources:
           - type: archive
-            url: https://github.com/libvips/libvips/releases/download/v8.18.7/vips-8.18.7.tar.xz
-            sha256: 5baaead3b0bb20ffdb9e9ff09aa9fda08620923df77b63b436654cb5e0b3bf94
+            url: https://github.com/libvips/libvips/releases/download/v8.19.0/vips-8.19.0.tar.xz
+            sha256: a2eb91459bd12bbe25c5a76e186efb410f56291bec4b8939a40f80228c153464
       - name: python3-cffi
         buildsystem: simple
         build-commands:
@@ -123,12 +111,10 @@ modules:
             --prefix=${FLATPAK_DEST} "cffi~=1.17.1" --no-build-isolation
         sources:
           - type: file
-            url: 
-              https://files.pythonhosted.org/packages/fc/97/c783634659c2920c3fc70419e3af40972dbaf758daa229a7d6ea6135c90d/cffi-1.17.1.tar.gz
+            url: https://files.pythonhosted.org/packages/fc/97/c783634659c2920c3fc70419e3af40972dbaf758daa229a7d6ea6135c90d/cffi-1.17.1.tar.gz
             sha256: 1c39c6016c32bc48dd54561950ebd6836e1670f2ae46128f67cf49e789c52824
           - type: file
-            url: 
-              https://files.pythonhosted.org/packages/13/a3/a812df4e2dd5696d1f351d58b8fe16a405b234ad2886a0dab9183fb78109/pycparser-2.22-py3-none-any.whl
+            url: https://files.pythonhosted.org/packages/13/a3/a812df4e2dd5696d1f351d58b8fe16a405b234ad2886a0dab9183fb78109/pycparser-2.22-py3-none-any.whl
             sha256: c3702b6d3dd8c7abc1afa565d7e63d53a1d0bd86cdc24edd75470f4de499cfcc
 
   - name: openblas
@@ -146,8 +132,7 @@ modules:
       - -DDYNAMIC_ARCH=ON
     sources:
       - type: archive
-        url: 
-          https://github.com/OpenMathLib/OpenBLAS/releases/download/v0.3.34/OpenBLAS-0.3.34.tar.gz
+        url: https://github.com/OpenMathLib/OpenBLAS/releases/download/v0.3.34/OpenBLAS-0.3.34.tar.gz
         sha256: cd7e129868320cc2d033afa920e31202dfe0b8066a5b66661900ccc0f197dfed
 
   - name: python3-maturin
@@ -180,67 +165,48 @@ modules:
         CARGO_HOME: /run/build/python3-vtracer/cargo
         CARGO_NET_OFFLINE: 'true'
     build-commands:
-      - cargo fetch --manifest-path ./cmdapp/Cargo.toml --verbose
-      - maturin build --release --compatibility linux --manifest-path ./cmdapp/Cargo.toml
-      - pip3 install --verbose --exists-action=i --no-index --find-links=file://${PWD}/target/wheels
+      - cargo fetch --manifest-path ./crates/vtracer-py/Cargo.toml --verbose
+      - maturin build --release --compatibility linux --manifest-path ./crates/vtracer-py/Cargo.toml
+      - pip3 install --verbose --exists-action=i --no-index --find-links=file://${PWD}/crates/vtracer-py/target/wheels
         --prefix=${FLATPAK_DEST} vtracer --no-build-isolation
     sources:
       - cargo-sources-vtracer.json
       - type: git
         url: https://github.com/visioncortex/vtracer.git
-        tag: 0.6.15
-        commit: fd9cdb08e622f237eb05be553a020ddc9e4c47a1
+        tag: 1.1.0
+        commit: c1ed5416aa739a93fa196c7f10fe5383d801be97
 
 
   - name: python3-msgpack
     buildsystem: simple
     build-commands:
       - pip3 install --verbose --exists-action=i --no-index --find-links="file://${PWD}"
-        --prefix=${FLATPAK_DEST} "msgpack==1.2.3" --no-build-isolation
+        --prefix=${FLATPAK_DEST} "msgpack==1.2.4" --no-build-isolation
     sources:
       - type: file
-        url: 
-          https://files.pythonhosted.org/packages/b0/30/c394d37898db9212d1693456cdf363c7e1a097d0b63e10664007f3df3ec1/msgpack-1.2.3-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
-        sha256: 07c9733089d1b176c3dd2f7fa268452f9d5d784d076473499d754a58e8d1fbbb
+        url: https://files.pythonhosted.org/packages/c9/94/562e0733593a780c70b0b18994f30c205149f7f9f4efbe3e9b00b88612c5/msgpack-1.2.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+        sha256: 7fabd415c41e62006c6641fcdf5b3e866f581c4e11c58328c0d0f69584b9577d
       - type: file
-        url: 
-          https://files.pythonhosted.org/packages/08/6a/e5fc57136e8bacccb2b39627dea2cd546540a06181e22fe6db90e15b3ae4/msgpack-1.2.3-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl
-        sha256: 5e0d7950ca3c1bbae291d0552dd3bb2792fc680629c4c0d44e47e5bab969f3ca
+        url: https://files.pythonhosted.org/packages/6c/10/cd55a69fec29df26884b178dc4b1803442ec82abf929604aac619881917a/msgpack-1.2.4-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl
+        sha256: e9c5ba0f053a7e98f013f083c9d1b2dffb26cad8c897c533d8286e44ed24c669
 
-  # raygeo and raydriver ship prebuilt manylinux wheels for both x86_64 and
-  # aarch64 (cp311-abi3), so no Rust compilation is needed anymore. Their
-  # runtime dependencies (msgpack, numpy, zeroconf) are installed by separate
+  # raygeo ships prebuilt manylinux wheels for both x86_64 and aarch64
+  # (cp311-abi3), so no Rust compilation is needed anymore. It now also
+  # contains the driver stack formerly shipped as the raydriver package.
+  # Its runtime dependencies (msgpack, numpy) are installed by separate
   # modules.
   - name: python3-raygeo
     buildsystem: simple
     build-commands:
       - pip3 install --verbose --exists-action=i --no-index --find-links="file://${PWD}"
-        --prefix=${FLATPAK_DEST} "raygeo==1.76.0" --no-deps --no-build-isolation
+        --prefix=${FLATPAK_DEST} "raygeo==2.10.1" --no-deps --no-build-isolation
     sources:
       - type: file
-        url: 
-          https://files.pythonhosted.org/packages/18/45/79e49fc26088b78818ac05f0836c130eb5841617d40c50e3de61563e77ac/raygeo-1.76.0-cp311-abi3-manylinux_2_35_x86_64.whl
-        sha256: 28c423370af956154c911619c17f4994209d046d66396e28f353069366b61652
+        url: https://files.pythonhosted.org/packages/2b/de/d6fab382be0e20e2bcfec3d8d5196418b2b7fc0a3fdb8de8cc3d928c71cf/raygeo-2.10.1-cp311-abi3-manylinux_2_35_x86_64.whl
+        sha256: 9cf28635b9bd6029334194b20c22750836c112c021a0f3ca31964efb4ec27677
       - type: file
-        url: 
-          https://files.pythonhosted.org/packages/3d/7e/2bf4478b819aaf3cd7c93314baa66208f8918bb9a370a758bbdfb1a70989/raygeo-1.76.0-cp311-abi3-manylinux_2_35_aarch64.whl
-        sha256: af404084023278444d4ed7f96256599e217dbee8c29332e5c15c4672fba4c434
-
-  - name: python3-raydriver
-    buildsystem: simple
-    build-commands:
-      - pip3 install --verbose --exists-action=i --no-index --find-links="file://${PWD}"
-        --prefix=${FLATPAK_DEST} "raydriver==1.3.2" --no-deps --no-build-isolation
-    sources:
-      - type: file
-        url: 
-          https://files.pythonhosted.org/packages/45/65/e72f3c1bc078ce8dfe6c8f70de2e564d49be7dcd92d96329c949c41d61d0/raydriver-1.3.2-cp311-abi3-manylinux_2_34_x86_64.whl
-        sha256: f322ea29b7b966dba48d687312fd09c495ca19f609b7bd2c0e7ec6b24f773eb1
-      - type: file
-        url: 
-          https://files.pythonhosted.org/packages/8f/e6/8223a8016f0411eb09d87d7d21d97f7c01126196a39c791da9dda37525ab/raydriver-1.3.2-cp311-abi3-manylinux_2_34_aarch64.whl
-        sha256: 06e329e0bdd64d0fe51a01698645e0001ff006037f08a723b01b524901c0e63d
-
+        url: https://files.pythonhosted.org/packages/80/07/f4075fa91c28d4061232a2a7e1833748c98d6c24301562e1263d41ac18c9/raygeo-2.10.1-cp311-abi3-manylinux_2_35_aarch64.whl
+        sha256: 057df84caa8d3af93520266fc3b9dd6b8ae4fc87c783c81a07ab40ccb4c27981
 
   - name: python3-pyclipper
     buildsystem: simple
@@ -249,8 +215,7 @@ modules:
         --prefix=${FLATPAK_DEST} "pyclipper==1.3.0.post6" --no-build-isolation --use-deprecated=legacy-resolver
     sources:
       - type: file
-        url: 
-          https://files.pythonhosted.org/packages/4a/b2/550fe500e49c464d73fabcb8cb04d47e4885d6ca4cfc1f5b0a125a95b19a/pyclipper-1.3.0.post6.tar.gz
+        url: https://files.pythonhosted.org/packages/4a/b2/550fe500e49c464d73fabcb8cb04d47e4885d6ca4cfc1f5b0a125a95b19a/pyclipper-1.3.0.post6.tar.gz
         sha256: 42bff0102fa7a7f2abdd795a2594654d62b786d0c6cd67b72d469114fdeb608c
 
   - name: python3-expandvars
@@ -260,8 +225,7 @@ modules:
         --prefix=${FLATPAK_DEST} "expandvars" --no-build-isolation
     sources:
       - type: file
-        url: 
-          https://files.pythonhosted.org/packages/7f/e6/79c43f7a55264e479a9fbf21ddba6a73530b3ea8439a8bb7fa5a281721af/expandvars-1.1.2-py3-none-any.whl
+        url: https://files.pythonhosted.org/packages/7f/e6/79c43f7a55264e479a9fbf21ddba6a73530b3ea8439a8bb7fa5a281721af/expandvars-1.1.2-py3-none-any.whl
         sha256: d1652fe4e61914f5b88ada93aaedb396446f55ae4621de45c8cb9f66e5712526
 
   - shared-modules/glu/glu-9.json
@@ -290,10 +254,10 @@ modules:
         -c 'import sys; print("%s.%s" %sys.version_info[0:2])')/site-packages/rayforge/version.txt
     sources:
       - type: git
-        url: https://github.com/barebaric/rayforge.git
+        url: https://github.com/rayforge-org/rayforge.git
         tag: 1.15.0
         x-checker-data:
           type: git
-          url: https://github.com/barebaric/rayforge.git
+          url: https://github.com/rayforge-org/rayforge.git
           tag-pattern: ^([\d\.]+(?:-[\w\.]+)?)$
         commit: cf3f45cf72fdf06803e55bc255b532ce9c326a48
