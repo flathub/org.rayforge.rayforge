@@ -199,14 +199,14 @@ modules:
     buildsystem: simple
     build-commands:
       - pip3 install --verbose --exists-action=i --no-index --find-links="file://${PWD}"
-        --prefix=${FLATPAK_DEST} "raygeo==2.10.1" --no-deps --no-build-isolation
+        --prefix=${FLATPAK_DEST} "raygeo==2.10.3" --no-deps --no-build-isolation
     sources:
       - type: file
-        url: https://files.pythonhosted.org/packages/2b/de/d6fab382be0e20e2bcfec3d8d5196418b2b7fc0a3fdb8de8cc3d928c71cf/raygeo-2.10.1-cp311-abi3-manylinux_2_35_x86_64.whl
-        sha256: 9cf28635b9bd6029334194b20c22750836c112c021a0f3ca31964efb4ec27677
+        url: https://files.pythonhosted.org/packages/98/2c/f82ed2f8c17b787cb544f1b130ac95b6b717dfe394e5241a08ac9038dfa8/raygeo-2.10.3-cp311-abi3-manylinux_2_35_x86_64.whl
+        sha256: aaa793cd17417e6aa05d20d78e054b46fe3d841e69f96588f311ed24d11a118f
       - type: file
-        url: https://files.pythonhosted.org/packages/80/07/f4075fa91c28d4061232a2a7e1833748c98d6c24301562e1263d41ac18c9/raygeo-2.10.1-cp311-abi3-manylinux_2_35_aarch64.whl
-        sha256: 057df84caa8d3af93520266fc3b9dd6b8ae4fc87c783c81a07ab40ccb4c27981
+        url: https://files.pythonhosted.org/packages/48/0a/44825bcfaac3d1b5bf5daa71eef454d493c5ae2cbdc1fbac082377d04a74/raygeo-2.10.3-cp311-abi3-manylinux_2_35_aarch64.whl
+        sha256: cb29f394d1e1e6615fa63f99b1f35557ef579f0fef72df89993a0b4cb94b1d2b
 
   - name: python3-pyclipper
     buildsystem: simple
@@ -255,9 +255,9 @@ modules:
     sources:
       - type: git
         url: https://github.com/rayforge-org/rayforge.git
-        tag: 1.15.0
+        tag: 1.15.1
         x-checker-data:
           type: git
           url: https://github.com/rayforge-org/rayforge.git
           tag-pattern: ^([\d\.]+(?:-[\w\.]+)?)$
-        commit: cf3f45cf72fdf06803e55bc255b532ce9c326a48
+        commit: 82bf3e41abae5236ac4c5659de9bcf57b16039db
